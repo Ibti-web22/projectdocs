@@ -1,0 +1,97 @@
+/* Container styling */
+:root {
+  --container-max: 65vw;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem;
+}
+
+h1, h2, h3 { line-height: 1.2; }
+
+.site-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem 0;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Responsive container on small screens */
+@media (max-width: 768px) {
+  :root { --container-max: 92vw; }
+}
+/* --- Kleuren --- */
+:root {
+  --primary: #6b4ce6; /* paarsblauw accent */
+  --bg: #f9f9ff;      /* zachte achtergrondkleur */
+  --text: #222;
+}
+
+/* --- Algemene stijl --- */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* --- Navigatie --- */
+.site-nav a {
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* --- Titels --- */
+h1, h2 {
+  color: var(--primary);
+}
+
+/* --- Footer --- */
+.site-footer {
+  border-top: 1px solid #ddd;
+  margin-top: 2rem;
+  padding: 1rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
